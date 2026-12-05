@@ -3,5 +3,5 @@ window.APP_CONFIG = {
   SUPABASE_PUBLISHABLE_KEY: "sb_publishable_MTzoq4AwJM4vSz71vUijcQ_mFo6zXeE",
   ADMIN_EMAIL: "vv0303747@gmail.com",
   INSTAGRAM_URL: "https://www.instagram.com/realwithujjwal/",
-  YOUTUBE_URL: ""
+  YOUTUBE_URL: "https://www.youtube.com/@ujjwalyadav2901"
 };
