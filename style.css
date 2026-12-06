@@ -172,3 +172,5 @@ footer{background:#17334c;border-top:0;color:#d6e0e9}
 @media(min-width:1100px){.product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:800px){.hero{padding-top:45px;padding-bottom:44px}.hero-art{border-radius:12px}}
 @media(max-width:600px){.hero h1{color:#172536}.product-card{border-radius:10px}.product-image{background:#f4f6f8}.collection-tile{border-radius:10px}.section-title h2{font-size:29px}}
+
+/* Deployment refresh: retain the light marketplace theme as the active design. */
