@@ -54,3 +54,10 @@ SECURITY
 - config.js contains the Supabase publishable key, which is designed for browser use.
 - Never expose a Supabase service_role/secret key, admin password or email OTP.
 - Existing admin email authorization remains vv0303747@gmail.com.
+
+
+EDITORIAL PREMIUM DESIGN UPDATE
+- Upload index.html, style.css, admin.html and config.js to your existing GitHub/Netlify site.
+- Keep your existing Supabase project and product data. Do NOT rerun setup.sql.
+- analytics-migration.sql is included for reference only. Run it only if you have not already run it.
+- Product click analytics measure affiliate-button clicks, not confirmed sales or commissions.
