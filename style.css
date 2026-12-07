@@ -383,3 +383,10 @@ footer{background:#111827;color:#e9edf4;padding:22px 0}
 .footer-social svg .solid{fill:currentColor;stroke:none}
 @media(max-width:900px){.product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.marketplace-nav{grid-template-columns:auto minmax(160px,1fr)}}
 @media(max-width:650px){.hero{grid-template-columns:1fr;padding:25px 20px}.hero-art{display:none}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.footer-inner{justify-content:center;text-align:center}.footer-social{width:100%;justify-content:center}.marketplace-nav{grid-template-columns:1fr}.marketplace-nav .nav-links{grid-column:auto}}
+
+
+/* Clean storefront navigation after removing editorial hero/collections */
+.admin-nav-link{background:#f5b923;color:#111827!important;padding:9px 16px!important;border-radius:8px;font-weight:800}
+.admin-nav-link:hover{background:#e7a70c;color:#111827!important}
+.main{padding-top:34px}
+@media(max-width:650px){.main{padding-top:22px}.marketplace-nav .nav-links{align-items:center}}
