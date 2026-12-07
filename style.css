@@ -250,3 +250,14 @@ footer{background:#493a2c;border-top:0;color:#e8ddce}
 .outline-btn{background:#fffaf2;color:#594b3a;border:1px solid #e5d9c8}.outline-btn:hover{border-color:#bd936b;background:#fbf2e6;color:#8d5e39}
 .panel .primary-btn,.auth-panel .primary-btn,.product-form .primary-btn{background:#b87943;color:#fffaf2}
 @media(max-width:600px){.hero h1{color:#30291f}.product-card{border-radius:10px}.product-image{background:#f3ebdf}.collection-tile{border-radius:10px}}
+
+
+/* Branded social follow buttons */
+.social{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap}
+.social-follow{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:11px 15px;border-radius:12px;font-size:13px;font-weight:800;transition:transform .2s,box-shadow .2s,filter .2s}
+.social-follow:hover{transform:translateY(-2px);filter:brightness(1.04)}
+.social-icon{width:19px;height:19px;flex:0 0 19px}
+.instagram-follow{color:#fff;background:linear-gradient(115deg,#833ab4 0%,#e1306c 52%,#f77737 100%);box-shadow:0 7px 18px rgba(225,48,108,.2)}
+.youtube-follow{color:#fff;background:#e62117;box-shadow:0 7px 18px rgba(230,33,23,.18)}
+.social-arrow{font-size:14px;opacity:.9}
+@media(max-width:520px){.social-follow{width:100%;max-width:270px}}
