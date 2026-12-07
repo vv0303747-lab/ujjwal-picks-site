@@ -174,3 +174,79 @@ footer{background:#17334c;border-top:0;color:#d6e0e9}
 @media(max-width:600px){.hero h1{color:#172536}.product-card{border-radius:10px}.product-image{background:#f4f6f8}.collection-tile{border-radius:10px}.section-title h2{font-size:29px}}
 
 /* Deployment refresh: retain the light marketplace theme as the active design. */
+
+
+/* CREAM MARKETPLACE THEME — UJJWAL PICKS */
+:root{
+  color-scheme:light;
+  --bg:#f6f0e5;--panel:#fffaf1;--panel2:#eee4d5;--text:#30291f;
+  --muted:#817565;--line:#e7dccb;--accent:#b87943;--accent2:#d9a875;
+  --shadow:0 12px 32px rgba(75,55,32,.08)
+}
+html{background:#f6f0e5}
+body{background:linear-gradient(180deg,#fbf7ef 0%,#f5eddf 52%,#f2e8d8 100%);background-attachment:fixed;color:#30291f}
+body:before{display:none}
+.topbar{background:rgba(251,247,239,.94);border-bottom:1px solid #e7dccb;box-shadow:0 2px 12px rgba(75,55,32,.04)}
+.logo,.logo-word{color:#30291f}.logo-mark{background:#594431;color:#fff8ed}.logo-dot{color:#b87943}
+.nav-links{color:#776956}.nav-links a:hover,.text-link:hover{color:#a76536}
+.admin-link{border-color:#dfd1bd;color:#594b3a}
+.eyebrow{color:#9a633b}.hero .eyebrow{background:#f8ecda;border:1px solid #ead7bd}
+.eyebrow-dot{background:#bd8050;box-shadow:none}
+.hero h1{color:#30291f}.hero h1 em{color:#ad7046}
+.hero-copy>p,.hero p,.hero-note,.section-subtitle,.collection-heading>span{color:#817565}
+.hero-note-dot{background:#a6a77a}
+.primary-btn{background:#594431;color:#fff8ed;box-shadow:0 5px 14px rgba(75,55,32,.12)}
+.primary-btn:hover{background:#70583f;color:#fff8ed}
+.text-link{color:#71563d}
+.hero-art{background:radial-gradient(ellipse at 72% 20%,rgba(255,255,255,.85),transparent 34%),linear-gradient(135deg,#e9ddc9,#dfcdb4 55%,#f3e7d3);border:1px solid #e2d2bd}
+.art-orbit{border-color:rgba(91,69,45,.16)}.art-label,.art-stamp{color:#715b43}
+.art-card-back{background:#fff8ec;color:#6b5945}.art-card-back b{color:#b87943}
+.art-card-front{background:#594431;color:#fff8ed}.art-small{color:#e2d0b8}.art-spark{color:#e3b77d}
+.art-stamp{border-color:#a58a6b;color:#715b43}
+.collection-heading h2,.section-title h2{color:#30291f}
+.tech-tile{background:linear-gradient(135deg,#e4e8d9,#d8dfcc);color:#46513b}
+.home-tile{background:linear-gradient(135deg,#f0dfc9,#e8d0b5);color:#765137}
+.life-tile{background:linear-gradient(135deg,#e8e0d1,#ddd4c2);color:#625642}
+.collection-tile{border:1px solid rgba(91,69,45,.08)}
+.search-wrap{background:#fffaf2;border:1px solid #e4d8c7;box-shadow:0 3px 12px rgba(75,55,32,.04);color:#8b7d6b}
+.search-wrap:focus-within{border-color:#bd936b;box-shadow:0 0 0 3px rgba(184,121,67,.10)}
+.search-wrap input{color:#30291f}.search-wrap input::placeholder{color:#a19482}
+.filter{background:#fffaf2;border:1px solid #e5d9c8;color:#776956}
+.filter:hover{border-color:#c69b72;color:#8d5e39}
+.filter.active{background:#594431;color:#fff8ed;border-color:#594431;box-shadow:none}
+.sort-select,.review-form input,.review-form select,.review-form textarea{background:#fffaf2;color:#30291f;border:1px solid #e5d9c8}
+.sort-select:focus,.review-form input:focus,.review-form select:focus,.review-form textarea:focus{border-color:#bd936b;outline:none;box-shadow:0 0 0 3px rgba(184,121,67,.10)}
+.product-card{background:#fffaf2;border:1px solid #e8dece;box-shadow:0 5px 18px rgba(75,55,32,.045)}
+.product-card:hover{border-color:#d9c5aa;box-shadow:0 14px 30px rgba(75,55,32,.10)}
+.product-image{background:linear-gradient(145deg,#f7f1e7,#eee5d8);color:#958675}
+.product-image img{mix-blend-mode:multiply}
+.product-category{color:#a36b42}.product-info h3{color:#30291f}
+.description,.rating-line,.review-item p{color:#817565}
+.price{color:#30291f}
+.affiliate-label{color:#806d59;background:#f5eee3;border:1px solid #e9dece}
+.buy-btn{background:#b87943;color:#fffaf2;box-shadow:none}
+.buy-btn:hover{background:#9f6336;filter:none}
+.buy-btn.flipkart{background:#345f80;color:#fff}
+.trending-tag{background:#594431;color:#fff8ed}
+.wish-btn{background:rgba(255,250,242,.96);color:#66523e;border:1px solid #e7dccb;box-shadow:0 2px 8px rgba(75,55,32,.08)}
+.wish-btn.saved{color:#c65364;border-color:#e5a4af}
+.stars{color:#c28b39}.review-panel{border-top:1px solid #e9dfd1}.review-item{border-bottom:1px solid #eee5d9}.review-item strong{color:#9a633b}
+.empty{background:#fffaf2;border:1px dashed #dfd1bd;color:#817565}.empty strong{color:#30291f}
+footer{background:#493a2c;border-top:0;color:#e8ddce}
+.footer-brand{color:#fff8ed}.footer-brand>span{color:#e4b77e}.footer-brand small,.footer-disclosure{color:#d0c1ad}.footer-handle{color:#f0e5d6}
+.admin-heading h1,.dash-top h2{color:#30291f}.admin-heading p,.muted,.help{color:#817565}
+.panel{background:#fffaf2;border:1px solid #e8dece;box-shadow:0 6px 20px rgba(75,55,32,.05)}
+.panel h2{color:#493a2c}
+.auth-panel label,.product-form label{color:#594b3a}
+.auth-panel input,.product-form input,.product-form textarea,.product-form select{background:#fffdf8;color:#30291f;border:1px solid #e5d9c8}
+.auth-panel input:focus,.product-form input:focus,.product-form textarea:focus,.product-form select:focus{border-color:#bd936b;outline:none;box-shadow:0 0 0 3px rgba(184,121,67,.10)}
+.metric-card{background:linear-gradient(145deg,#fffaf2,#f2eadc);border:1px solid #e8dece}
+.metric-card span{color:#817565}.metric-card strong{color:#594431}
+.admin-product{border-color:#eee5d9}.mini-photo{background:#f0e8dc}
+.admin-product-text strong{color:#30291f}.admin-product-text span{color:#817565}
+.report-row,.queue-item{border-color:#eee5d9}.report-row span,.queue-item strong{color:#493a2c}.report-row strong{color:#9a633b}
+.mini-btn{background:#fffaf2;color:#594b3a;border:1px solid #e5d9c8}.mini-btn:hover{border-color:#bd936b;color:#8d5e39}
+.danger{color:#c63d4b!important;border-color:#f0cbd0!important}
+.outline-btn{background:#fffaf2;color:#594b3a;border:1px solid #e5d9c8}.outline-btn:hover{border-color:#bd936b;background:#fbf2e6;color:#8d5e39}
+.panel .primary-btn,.auth-panel .primary-btn,.product-form .primary-btn{background:#b87943;color:#fffaf2}
+@media(max-width:600px){.hero h1{color:#30291f}.product-card{border-radius:10px}.product-image{background:#f3ebdf}.collection-tile{border-radius:10px}}
