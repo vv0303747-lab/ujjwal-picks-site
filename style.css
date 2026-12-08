@@ -404,3 +404,29 @@ footer{background:#111827;color:#e9edf4;padding:22px 0}
 .dash-top{margin:12px 0 15px}.dash-top h2{font-size:21px}.analytics-grid{gap:14px}.metric-card{padding:20px;border-radius:14px;position:relative;overflow:hidden}.metric-card:after{content:"";position:absolute;width:70px;height:70px;border-radius:50%;right:-22px;top:-25px;background:rgba(184,121,67,.08)}.metric-card strong{font-size:30px}.analytics-panel,.settingsPanel{border-radius:14px;margin-bottom:16px;padding:22px}.panel{border-radius:14px}.panel h2{font-size:18px}.admin-layout{grid-template-columns:minmax(300px,.85fr) minmax(0,1.15fr);gap:16px}.product-form{position:sticky;top:138px}.form-kicker{font-size:9px;letter-spacing:1.6px;font-weight:900;color:#a36b42;margin-bottom:8px}.product-form>p{margin-top:-8px}.list-panel{min-height:260px}.admin-product{gap:12px;padding:14px 0}.mini-photo{width:54px;height:54px;border-radius:10px}.admin-product-text strong{font-size:13px}.admin-product-text span{font-size:11px}.mini-btn{font-size:11px;padding:8px 10px}.product-form input,.product-form select,.product-form textarea{padding:13px;border-radius:9px}.product-form label{margin:16px 0}.product-form .primary-btn{padding:13px 19px;border-radius:9px}
 @media(max-width:850px){.admin-layout{grid-template-columns:1fr}.product-form{position:static}.admin-tabs{top:60px}}
 @media(max-width:600px){.admin-main{width:calc(100% - 26px);padding-top:18px}.admin-welcome{align-items:flex-start;flex-direction:column;padding:20px}.admin-welcome h1{font-size:22px}.admin-tabs{position:static;gap:4px;padding:7px}.admin-tabs a{padding:8px 10px;font-size:11px}.analytics-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.metric-card{padding:14px}.metric-card strong{font-size:24px}.admin-product{flex-wrap:wrap}.admin-product-text{min-width:calc(100% - 75px)}.product-form{padding:17px}.auth-panel{padding:20px}}
+
+
+/* OPTIONAL VISITOR ACCOUNT — lightweight modal */
+.account-nav-btn{border:1px solid rgba(255,248,237,.35);background:transparent;color:#fff8ed;padding:8px 13px;border-radius:8px;font:inherit;font-size:12px;font-weight:800;cursor:pointer}
+.account-nav-btn:hover{background:rgba(255,255,255,.1)}
+.account-modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:18px;background:rgba(15,22,32,.58);backdrop-filter:blur(5px)}
+.account-modal[hidden]{display:none}
+.account-card{position:relative;width:min(440px,100%);padding:28px;border-radius:18px;background:#fffaf2;border:1px solid #e8dece;box-shadow:0 24px 70px rgba(0,0,0,.22)}
+.account-card h2{font-size:24px;color:#30291f;margin:9px 0}
+.account-card .muted{line-height:1.6}
+.account-card label{display:block;margin:14px 0;color:#594b3a;font-size:12px;font-weight:700}
+.account-card input{display:block;width:100%;margin-top:7px;padding:12px;border:1px solid #e5d9c8;border-radius:9px;background:#fffdf8;color:#30291f;font:inherit}
+.account-card input:focus{outline:2px solid rgba(184,121,67,.2);border-color:#bd936b}
+.account-card .primary-btn{width:100%;margin-top:8px;padding:13px}
+.account-close{position:absolute;right:15px;top:12px;border:0;background:transparent;color:#776956;font-size:27px;cursor:pointer}
+.account-mode-toggle{display:block;margin:14px auto 0;border:0;background:transparent;color:#9a633b;font-weight:800;font-size:12px;cursor:pointer}
+.account-message{min-height:18px;margin:13px 0 0;overflow-wrap:anywhere}
+.account-status{padding:14px;border-radius:10px;background:#f2eadc;color:#594431;font-weight:700;font-size:13px}
+.activity-list{display:grid}
+.activity-row{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:13px 0;border-bottom:1px solid #eee5d9}
+.activity-row:last-child{border-bottom:0}
+.activity-row>div{min-width:0;display:grid;gap:4px}
+.activity-row strong{font-size:13px;color:#493a2c}
+.activity-row span,.activity-row time{font-size:11px;color:#817565}
+.activity-row time{text-align:right;white-space:nowrap}
+@media(max-width:650px){.account-card{padding:23px 19px}.activity-row{align-items:flex-start;flex-direction:column;gap:5px}.activity-row time{text-align:left}.account-nav-btn{padding:8px 10px}}
