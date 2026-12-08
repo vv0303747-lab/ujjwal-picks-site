@@ -94,3 +94,52 @@ end;
 $$;
 revoke all on function public.get_admin_product_analytics() from public;
 grant execute on function public.get_admin_product_analytics() to authenticated;
+
+
+-- OPTIONAL VISITOR ACCOUNTS + ADMIN CLICK ACTIVITY
+-- Browsing and buying remain available without signing in.
+alter table public.product_clicks
+  add column if not exists user_id uuid references auth.users(id) on delete set null;
+
+drop policy if exists "Public can record product clicks" on public.product_clicks;
+create policy "Public can record product clicks" on public.product_clicks
+  for insert to anon, authenticated with check (
+    exists (select 1 from public.products p where p.id = product_id)
+    and (user_id is null or user_id = auth.uid())
+  );
+
+-- Admin-only recent activity. Only a voluntarily supplied display name is shown;
+-- anonymous visitors are represented by a short random browser ID.
+create or replace function public.get_admin_click_activity()
+returns table(
+  click_id bigint,
+  product_name text,
+  visitor_name text,
+  visitor_type text,
+  clicked_at timestamptz
+)
+language plpgsql
+security definer
+set search_path = public
+as $$
+begin
+  if lower(coalesce(auth.jwt() ->> 'email','')) <> 'vv0303747@gmail.com' then
+    raise exception 'Not authorized';
+  end if;
+  return query
+    select pc.id, p.name,
+      case
+        when pc.user_id is not null then coalesce(nullif(u.raw_user_meta_data ->> 'full_name',''), 'Member')
+        else 'Guest · ' || left(pc.visitor_id::text, 8)
+      end,
+      case when pc.user_id is not null then 'account' else 'anonymous' end,
+      pc.clicked_at
+    from public.product_clicks pc
+    join public.products p on p.id = pc.product_id
+    left join auth.users u on u.id = pc.user_id
+    order by pc.clicked_at desc
+    limit 100;
+end;
+$$;
+revoke all on function public.get_admin_click_activity() from public;
+grant execute on function public.get_admin_click_activity() to authenticated;
